@@ -1,0 +1,96 @@
+[{
+  "_id": {
+    "$oid": "6b0f7fa0cccdd14d8bee71eb"
+  },
+  "cliente_id": {
+    "$oid": "6b0f7f6fcccdd14d8bee71e8"
+  },
+  "fecha": {
+    "$date": "2026-12-02T02:17:04.852Z"
+  },
+  "items": [
+    {
+      "producto_id": {
+        "$oid": "6b0f7f35cccdd14d8bee71e6"
+      },
+      "nombre": "Caja de lápices de colores 12",
+      "cantidad": 1,
+      "precio": 22.5,
+      "subtotal": 22.5
+    },
+    {
+      "producto_id": {
+        "$oid": "6b0f7f35cccdd14d8bee71e5"
+      },
+      "nombre": "Resaltador amarillo",
+      "cantidad": 2,
+      "precio": 5.5,
+      "subtotal": 11
+    }
+  ],
+  "total": 33.5
+},
+{
+  "_id": {
+    "$oid": "6b0f7fa0cccdd14d8bee71ec"
+  },
+  "cliente_id": {
+    "$oid": "6b0f7f6fcccdd14d8bee71e9"
+  },
+  "fecha": {
+    "$date": "2026-12-02T02:17:04.857Z"
+  },
+  "items": [
+    {
+      "producto_id": {
+        "$oid": "6b0f7f35cccdd14d8bee71e2"
+      },
+      "nombre": "Cuaderno cuadriculado 80 hojas",
+      "cantidad": 3,
+      "precio": 14.5,
+      "subtotal": 43.5
+    },
+    {
+      "producto_id": {
+        "$oid": "6b0f7f35cccdd14d8bee71e4"
+      },
+      "nombre": "Marcador permanente negro",
+      "cantidad": 2,
+      "precio": 6.75,
+      "subtotal": 13.5
+    }
+  ],
+  "total": 57
+},
+{
+  "_id": {
+    "$oid": "6b0f7fa0cccdd14d8bee71ed"
+  },
+  "cliente_id": {
+    "$oid": "6b0f7f6fcccdd14d8bee71ea"
+  },
+  "fecha": {
+    "$date": "2026-12-02T02:17:04.861Z"
+  },
+  "items": [
+    {
+      "producto_id": {
+        "$oid": "6b0f7f35cccdd14d8bee71e3"
+      },
+      "nombre": "Cuaderno de composición 100 hojas",
+      "cantidad": 2,
+      "precio": 16,
+      "subtotal": 32
+    },
+    {
+      "producto_id": {
+        "$oid": "6b0f7eedcccdd14d8bee71e0"
+      },
+      "nombre": "Lapicero azul",
+      "cantidad": 3,
+      "precio": 2.25,
+      "subtotal": 6.75
+    }
+  ],
+  "total": 38.75
+}]

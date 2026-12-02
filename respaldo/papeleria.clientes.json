@@ -1,0 +1,41 @@
+[{
+  "_id": {
+    "$oid": "6b0f7f6fcccdd14d8bee71e7"
+  },
+  "nombre": "Consumidor Final",
+  "nit": "CF"
+},
+{
+  "_id": {
+    "$oid": "6b0f7f6fcccdd14d8bee71e8"
+  },
+  "nombre": "Ana López",
+  "nit": "1234567-8",
+  "telefono": "5555-1234",
+  "direccion": {
+    "zona": 3,
+    "ciudad": "Quetzaltenango"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0f7f6fcccdd14d8bee71e9"
+  },
+  "nombre": "Cliente de prueba 1",
+  "nit": "PRUEBA-001",
+  "direccion": {
+    "zona": 2,
+    "ciudad": "Sololá"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0f7f6fcccdd14d8bee71ea"
+  },
+  "nombre": "Cliente de prueba 2",
+  "nit": "PRUEBA-002",
+  "direccion": {
+    "zona": 1,
+    "ciudad": "Panajachel"
+  }
+}]

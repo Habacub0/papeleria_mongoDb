@@ -1,0 +1,128 @@
+[{
+  "_id": {
+    "$oid": "6b0f7eedcccdd14d8bee71dd"
+  },
+  "codigo": "CUA-001",
+  "nombre": "Cuaderno espiral 100 hojas",
+  "precio": 18.5,
+  "stock": 40,
+  "categoria_id": {
+    "$oid": "6b0f7eb8cccdd14d8bee71da"
+  },
+  "proveedor": "Distribuidora Escolar"
+},
+{
+  "_id": {
+    "$oid": "6b0f7eedcccdd14d8bee71de"
+  },
+  "codigo": "CUA-002",
+  "nombre": "Libreta de bolsillo",
+  "precio": 7,
+  "stock": 25,
+  "categoria_id": {
+    "$oid": "6b0f7eb8cccdd14d8bee71da"
+  },
+  "proveedor": "Distribuidora Escolar"
+},
+{
+  "_id": {
+    "$oid": "6b0f7eedcccdd14d8bee71df"
+  },
+  "codigo": "ESC-001",
+  "nombre": "Lápiz HB",
+  "precio": 1.5,
+  "stock": 200,
+  "categoria_id": {
+    "$oid": "6b0f7eb8cccdd14d8bee71db"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0f7eedcccdd14d8bee71e0"
+  },
+  "codigo": "ESC-002",
+  "nombre": "Lapicero azul",
+  "precio": 2.5,
+  "stock": 150,
+  "categoria_id": {
+    "$oid": "6b0f7eb8cccdd14d8bee71db"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0f7eedcccdd14d8bee71e1"
+  },
+  "codigo": "ART-001",
+  "nombre": "Caja de crayones 12",
+  "precio": 12,
+  "stock": 28,
+  "categoria_id": {
+    "$oid": "6b0f7eb8cccdd14d8bee71dc"
+  },
+  "etiquetas": [
+    "infantil",
+    "colores"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0f7f35cccdd14d8bee71e2"
+  },
+  "codigo": "CUA-003",
+  "nombre": "Cuaderno cuadriculado 80 hojas",
+  "precio": 14.5,
+  "stock": 30,
+  "categoria_id": {
+    "$oid": "6b0f7eb8cccdd14d8bee71da"
+  },
+  "proveedor": "Distribuidora Escolar"
+},
+{
+  "_id": {
+    "$oid": "6b0f7f35cccdd14d8bee71e3"
+  },
+  "codigo": "CUA-004",
+  "nombre": "Cuaderno de composición 100 hojas",
+  "precio": 16,
+  "stock": 18,
+  "categoria_id": {
+    "$oid": "6b0f7eb8cccdd14d8bee71da"
+  },
+  "proveedor": "Distribuidora Escolar"
+},
+{
+  "_id": {
+    "$oid": "6b0f7f35cccdd14d8bee71e4"
+  },
+  "codigo": "ESC-003",
+  "nombre": "Marcador permanente negro",
+  "precio": 6.75,
+  "stock": 24,
+  "categoria_id": {
+    "$oid": "6b0f7eb8cccdd14d8bee71db"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0f7f35cccdd14d8bee71e5"
+  },
+  "codigo": "ESC-004",
+  "nombre": "Resaltador amarillo",
+  "precio": 5.5,
+  "stock": 9,
+  "categoria_id": {
+    "$oid": "6b0f7eb8cccdd14d8bee71db"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0f7f35cccdd14d8bee71e6"
+  },
+  "codigo": "ART-002",
+  "nombre": "Caja de lápices de colores 12",
+  "precio": 22.5,
+  "stock": 15,
+  "categoria_id": {
+    "$oid": "6b0f7eb8cccdd14d8bee71dc"
+  }
+}]
